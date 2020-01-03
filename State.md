@@ -51,13 +51,13 @@
         },
         keywords: {
             1: {
-                word: "furniture",
                 id: 1,
+                word: "furniture",
                 postIds: [1, 2]
             },
             2: {
+                id: 2,
                 word: "treats"
-                id: 1,
                 postIds: [2]
             },
         }
