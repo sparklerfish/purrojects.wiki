@@ -40,23 +40,5 @@
 
 `project_id` is a foreign key referencing `projects`
 
-# `keywords`
-| **Column Name** | **Data Type** | **Notes** |
-|-----------------|---------------|-----------| 
-| `id` | integer | not null, primary key |
-| `word` | string | not null, unique, indexed |
-| `created_at` | datetime | not null |
-| `updated_at` | datetime | not null |
 
-# `keyword_tags`
-| **Column Name** | **Data Type** | **Notes** |
-|-----------------|---------------|-----------| 
-| `project_id` | integer | not null, indexed, foreign key |
-| `keyword_id` | integer | not null, indexed, foreign key |
-| `created_at` | datetime | not null |
-| `updated_at` | datetime | not null |
-
-`project_id` is a foreign key referencing `projects`
-
-`keyword_id` is a foreign key referencing `keywords`
 
