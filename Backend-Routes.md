@@ -28,8 +28,9 @@
 * `PATCH /api/projects/:id/comments/:id` - edits a comment on a project
 * `DELETE /api/projects/:id/comments/:id` - removes a comment on a project
 
-### `keywords`
-* `GET /api/projects/:id/keywords` - returns keywords on a project
-* `GET /api/projects/:id/keywords/:id` - returns keyword on a project
-* `POST /api/projects/:id/keywords` - creates a keyword on a project
-* `DELETE /api/projects/:id/keywords/:id` - removes a keyword on a project
+### `steps`
+* `GET /api/projects/:id/steps` - returns steps on a project
+* `GET /api/projects/:id/steps/:id` - returns step on a project
+* `POST /api/projects/:id/steps` - creates a step on a project
+* `PATCH /api/projects/:id/steps/:id` - edits a step on a project
+* `DELETE /api/projects/:id/steps/:id` - removes a step on a project
