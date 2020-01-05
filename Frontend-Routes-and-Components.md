@@ -27,7 +27,7 @@ Routes to render components between `nav` and `footer`:
     * `CommentIndex`
         * `CommentIndexItem`
     * `CommentNewForm`
-* `/projects/:projects/new`
+* `/projects/new`
     * `ProjectNewForm`
-* `/projects/:projects/edit`
+* `/projects/:projectId/edit`
     * `ProjectEditForm`
