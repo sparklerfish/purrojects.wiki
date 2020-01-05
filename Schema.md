@@ -40,5 +40,13 @@
 
 `project_id` is a foreign key referencing `projects`
 
+# `steps`
+| **Column Name** | **Data Type** | **Notes** |
+|-----------------|---------------|-----------| 
+| `id` | integer | not null, primary key |
+| `body` | text | not null |
+| `project_id` | integer | not null, indexed, foreign key |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
 
-
+`project_id` is a foreign key referencing `projects`
