@@ -21,8 +21,8 @@ Routes to render components between `nav` and `footer`:
     * `ProjectIndex`
 * `/projects/:projectId`
     * `ProjectShow`
-        * StepIndex
-            * StepIndexItem
+        * `StepIndex`
+            * `StepIndexItem`
     * `CommentForm`
     * `CommentIndex`
         * `CommentIndexItem`
