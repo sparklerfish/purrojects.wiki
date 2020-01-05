@@ -1,3 +1,5 @@
+# Frontend Routes and Components
+
 The component hierarchy is as follows:
 
 * `Root`
@@ -10,22 +12,22 @@ The component hierarchy is as follows:
 Routes to render components between `nav` and `footer`:
 
 * `/`
-    * Splash
+    * `Splash`
 * `/login`
-    * SessionForm
+    * `SessionForm`
 * `/signup`
-    * SessionForm
+    * `SessionForm`
 * `/projects`
-    * ProjectIndex
+    * `ProjectIndex`
 * `/projects/:projectId`
-    * ProjectShow
+    * `ProjectShow`
         * StepIndex
             * StepIndexItem
-    * CommentForm
-    * CommentIndex
-        * CommentIndexItem
-    * CommentNewForm
+    * `CommentForm`
+    * `CommentIndex`
+        * `CommentIndexItem`
+    * `CommentNewForm`
 * `/projects/:projects/new`
-    * ProjectNewForm
+    * `ProjectNewForm`
 * `/projects/:projects/edit`
-    * ProjectEditForm
+    * `ProjectEditForm`
