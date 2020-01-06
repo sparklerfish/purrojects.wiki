@@ -22,15 +22,15 @@
 * `DELETE /api/projects/:id` - removes a project
 
 ### `comments`
-* `GET /api/projects/:id/comments` - returns comments on a project
-* `GET /api/projects/:id/comments/:id` - returns comment on a project
-* `POST /api/projects/:id/comments` - creates a comment on a project
-* `PATCH /api/projects/:id/comments/:id` - edits a comment on a project
-* `DELETE /api/projects/:id/comments/:id` - removes a comment on a project
+* `GET /api/comments` - returns comments on a project
+* `GET /api/comments/:id` - returns comment on a project
+* `POST /api/comments` - creates a comment on a project
+* `PATCH /api/comments/:id` - edits a comment on a project
+* `DELETE /api/comments/:id` - removes a comment on a project
 
 ### `steps`
-* `GET /api/projects/:id/steps` - returns steps on a project
-* `GET /api/projects/:id/steps/:id` - returns step on a project
-* `POST /api/projects/:id/steps` - creates a step on a project
-* `PATCH /api/projects/:id/steps/:id` - edits a step on a project
-* `DELETE /api/projects/:id/steps/:id` - removes a step on a project
+* `GET /api/steps` - returns steps on a project
+* `GET /api/steps/:id` - returns step on a project
+* `POST /api/steps` - creates a step on a project
+* `PATCH /api/steps/:id` - edits a step on a project
+* `DELETE /api/steps/:id` - removes a step on a project
