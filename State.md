@@ -20,42 +20,19 @@
         projects: {
             1: {
                 id: 1,
+                authorId: 2,
                 title: "Freeze Dried Shrimp Treats",
                 body: "Here's how to make shrimp treats for your cat!",
                 stepIds: [1, 2, 3, 4],
-                authorId: 2,
                 commentIds: [1, 4, 7],
-                    steps: {
-                    1: {
-                        id: 1,
-                        body: "1. Preheat the oven to 450",
-                        postId: [1]
-                    },
-                    2: {
-                        id: 2,
-                        body: "2. Measure out 2 cups of flour"
-                        postId: [1]
-                    }
-                },
             },
             2: {
                 id: 2,
+                authorId: 1,
                 title: "Giant Cat Tree",
                 body: "Your cat will love to climb on this!",
                 stepIds: [5, 6, 7, 8],
-                authorId: 1,
                 commentIds: [2, 6],
-                    steps: {
-                    1: {
-                        id: 1,
-                        body: "1. Trace a 12 inch circle on the wood square,
-                        postId: [1]
-                    },
-                    2: {
-                        id: 2,
-                        body: "2. Cut the circle and sand the edges"
-                        postId: [1]
-                    }           
                 }
             },
         comments: {
@@ -70,8 +47,19 @@
                 body: "Fantastic project! So much fun to build.",
                 postId: 2,
                 authorId: 3
-            },
+            }
         },
+        steps: {
+            1: {
+                id: 1,
+                body: "1. Trace a 12 inch circle on the wood square",
+                projectId: [1]
+            },
+            2: {
+                id: 2,
+                body: "2. Cut the circle and sand the edges",
+                projectId: [1]
+            }
     },
     ui: {
         loading: true / false
