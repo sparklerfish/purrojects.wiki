@@ -3,7 +3,7 @@
 
 ***
 
-### `users`
+## `users`
 | **Column Name** | **Data Type** | **Notes** |
 |-----------------|---------------|-----------| 
 | `id` | integer | not null, primary key |
@@ -14,7 +14,7 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-### `projects`
+## `projects`
 | **Column Name** | **Data Type** | **Notes** |
 |-----------------|---------------|-----------| 
 | `id` | integer | not null, primary key |
@@ -26,7 +26,7 @@
 
 `author_id` is a foreign key referencing `users`
 
-### `comments`
+## `comments`
 | **Column Name** | **Data Type** | **Notes** |
 |-----------------|---------------|-----------| 
 | `id` | integer | not null, primary key |
@@ -40,7 +40,7 @@
 
 `project_id` is a foreign key referencing `projects`
 
-### `steps`
+## `steps`
 | **Column Name** | **Data Type** | **Notes** |
 |-----------------|---------------|-----------| 
 | `id` | integer | not null, primary key |
