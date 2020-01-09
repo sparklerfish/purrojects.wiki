@@ -1,20 +1,20 @@
 # Project MVPs
-**1. New account creation, login, and guest/demo login**
-**2. A production README**
-**3. Hosting on Heroku**
-**4. Projects**
+1. **New account creation, login, and guest/demo login**
+2. **A production README**
+3. **Hosting on Heroku**
+4. **Projects**
   * Adequate styling
   * Smooth, bug-free navigation
   * Adequate and appropriate seeds to demonstrate the feature
-**5. Commenting on projects**
+5. **Commenting on projects**
   * Adequate styling
   * Smooth, bug-free navigation
   * Adequate and appropriate seeds to demonstrate the feature
-**6. Adding photos and videos to projects**
+6. **Adding photos and videos to projects**
   * Adequate styling
   * Smooth, bug-free navigation
   * Adequate and appropriate seeds to demonstrate the feature
-**7. Searching projects by keyword**
+7. **Searching projects by keyword**
   * Adequate styling
   * Smooth, bug-free navigation
   * Adequate and appropriate seeds to demonstrate the feature
