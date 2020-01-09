@@ -1,11 +1,11 @@
 Purrojects is an Instructables clone for discovering and sharing cat-themed DIY projects. Users can create a project and upload photo or video along with each step. Users can search for projects.
 
 # Project MVPs
-### 1. **New account creation, login, and guest/demo login**
+### 1. **New account creation, login, and guest/demo login (1/8/20)**
 
 ### 2. **A production README**
 
-### 3. **Hosting on Heroku**
+### 3. **Hosting on Heroku (1/7/20)**
 
 ### 4. **Projects**
   * Adequate styling
