@@ -1,5 +1,7 @@
 Welcome to the purrojects wiki!
 
+# Purrojects Design Documents
+
 [Live Link to Purrojects on Heroku](https://purrojects.herokuapp.com)
 * [MVP List](https://github.com/sparklerfish/purrojects/wiki/MVP-List)
 * [Database Schema](https://github.com/sparklerfish/purrojects/wiki/Schema)
