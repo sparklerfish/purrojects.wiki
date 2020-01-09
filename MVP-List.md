@@ -26,5 +26,5 @@
   * Adequate and appropriate seeds to demonstrate the feature
 
 
-* **Bonus**: Featured project channels
-* **Bonus**: Categories
+**Bonus**: Featured project channels
+**Bonus**: Categories
