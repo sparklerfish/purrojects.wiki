@@ -44,6 +44,7 @@
 | **Column Name** | **Data Type** | **Notes** |
 |-----------------|---------------|-----------| 
 | `id` | integer | not null, primary key |
+| `title` | string | not null |
 | `body` | text | not null |
 | `project_id` | integer | not null, indexed, foreign key |
 | `created_at` | datetime | not null |
