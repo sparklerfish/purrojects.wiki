@@ -45,7 +45,7 @@
 |-----------------|---------------|-----------| 
 | `id` | integer | not null, primary key |
 | `title` | string | not null |
-| `body` | text | not null |
+| `body` | text | |
 | `project_id` | integer | not null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
