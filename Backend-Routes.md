@@ -25,8 +25,6 @@
 * `GET /api/comments` - returns comments on a project
 * `GET /api/comments/:id` - returns comment on a project
 * `POST /api/comments` - creates a comment on a project
-* `PATCH /api/comments/:id` - edits a comment on a project
-* `DELETE /api/comments/:id` - removes a comment on a project
 
 ### `steps`
 * `GET /api/steps` - returns steps on a project
